@@ -1,0 +1,10 @@
+# Terraform working files and state
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.plan
+
+# Local variable files
+terraform.tfvars
+*.auto.tfvars

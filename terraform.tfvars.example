@@ -1,0 +1,2 @@
+host_port = 8081
+app_image = "conversion-app:1.0"
