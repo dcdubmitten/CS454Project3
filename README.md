@@ -1,6 +1,7 @@
 # Project 3 - Reproducible Infrastructure with Terraform
 
 **Course:** CS454
+
 **Author:** Dom Williams
 
 ## What this project does
